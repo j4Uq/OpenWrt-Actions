@@ -2,4 +2,4 @@
 |--------|----------|
 | ACRH17 | [202611010346](https://github.com/j4Uq/OpenWrt-Actions/releases/tag/OpenWrt_ACRH17_202611010346_3682a14) |
 | K2P | [202611010350](https://github.com/j4Uq/OpenWrt-Actions/releases/tag/OpenWrt_K2P_202611010350_3682a14) |
-| N1 | [202612061659](https://github.com/j4Uq/OpenWrt-Actions/releases/tag/OpenWrt_N1_202612061659_7e9c221) |
+| N1 | [202612111554](https://github.com/j4Uq/OpenWrt-Actions/releases/tag/OpenWrt_N1_202612111554_718b889) |
